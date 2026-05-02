@@ -1,0 +1,6 @@
+{
+  "name": "@limettadev/showdown",
+  "module": "index.ts",
+  "private": true,
+  "type": "module"
+}
